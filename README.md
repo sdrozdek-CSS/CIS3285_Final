@@ -1,6 +1,6 @@
 # Retro Game Store Final Project
 
-An ASP.NET Core Razor Pages web application for browsing and purchasing retro video games across retro platforms (Game Boy, Dreamcast, SNES, PS1, etc.). Developed using a shortened 2 sprint process. This project is the final for CIS 3285.
+An ASP.NET Core Razor Pages web application for browsing and purchasing retro video games across older platforms (Game Boy, Dreamcast, SNES, PS1, etc.). Developed using a shortened 2 sprint process. This project is the final for CIS 3285.
 
 ## Features
 
