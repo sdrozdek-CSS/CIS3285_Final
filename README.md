@@ -23,7 +23,7 @@ RetroGameStore/
 ├── Data/          # Database and repository classes
 ├── Decorators/    # IOrderItem interface and decorators
 ├── Models/        # RetroGame inheritance hierarchy
-├── Pages/         # Razor Pages (.cshtml and .cshtml.cs)
+├── Pages/         # Razor Pages
 ├── Services/      # Pricing export services
 ├── wwwroot/       # Static assets 
 └── Program.cs     # Service registration
