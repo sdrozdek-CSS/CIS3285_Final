@@ -1,0 +1,26 @@
+@page
+@inject RetroGameStore.Data.IGameRepository GameRepository
+
+@{
+    ViewData["Title"] = "Catalog";
+    var games = await GameRepository.GetAllAsync();
+}
+
+<h1>Game catalog</h1>
+<div class="game-grid">
+@foreach (var game in games)
+{
+    <article class="game-card">
+        <div class="platform">@game.Platform</div>
+        <h2>@game.Title</h2>
+        <p>Released @game.ReleaseYear</p>
+        <p>Condition: @game.Condition</p>
+        <strong>@game.Price.ToString("C")</strong>
+        @if (game.IsOnSale)
+        {
+            <span class="sale">On sale</span>
+        }
+        <a asp-page="/Details" asp-route-id="@game.Id">View details</a>
+    </article>
+}
+</div>

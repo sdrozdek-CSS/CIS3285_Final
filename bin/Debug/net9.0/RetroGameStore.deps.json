@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "RetroGameStore/1.0.0": {
+        "runtime": {
+          "RetroGameStore.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RetroGameStore/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

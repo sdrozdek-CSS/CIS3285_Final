@@ -1,0 +1,31 @@
+@page "{id:int}"
+@inject RetroGameStore.Data.IGameRepository GameRepository
+
+@{
+    var id = RouteData.Values["id"] is int routeId
+        ? routeId
+        : int.Parse((string)RouteData.Values["id"]!);
+    var game = await GameRepository.GetByIdAsync(id);
+    ViewData["Title"] = game?.Title ?? "Game not found";
+}
+
+@if (game is null)
+{
+    <h1>Game not found</h1>
+    <p>There is no game with that ID.</p>
+    <a asp-page="/Catalog">Back to catalog</a>
+}
+else
+{
+    <article class="details">
+        <div class="platform">@game.Platform</div>
+        <h1>@game.Title</h1>
+        <p>@game.Description</p>
+        <dl>
+            <dt>Release year</dt><dd>@game.ReleaseYear</dd>
+            <dt>Condition</dt><dd>@game.Condition</dd>
+            <dt>Price</dt><dd>@game.Price.ToString("C")</dd>
+        </dl>
+        <a class="button" asp-page="/Catalog">Back to catalog</a>
+    </article>
+}

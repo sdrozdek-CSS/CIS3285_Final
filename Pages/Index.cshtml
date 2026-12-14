@@ -1,0 +1,28 @@
+@page
+@inject RetroGameStore.Data.IGameRepository GameRepository
+
+@{
+    ViewData["Title"] = "Placeholder Title";
+    var games = await GameRepository.GetPopularAsync();
+}
+
+<section class="hero">
+    <p class="eyebrow">Previously owned classics</p>
+    <h1>Find your next retro favorite</h1>
+    <p>Browse popular cartridge and disc games for classic systems.</p>
+    <a class="button" asp-page="/Catalog">View catalog</a>
+</section>
+
+<h2>Popular games</h2>
+<div class="game-grid">
+@foreach (var game in games)
+{
+    <article class="game-card">
+        <div class="platform">@game.Platform</div>
+        <h3>@game.Title</h3>
+        <p>@game.Description</p>
+        <strong>@game.Price.ToString("C")</strong>
+        <a asp-page="/Details" asp-route-id="@game.Id">View details</a>
+    </article>
+}
+</div>
