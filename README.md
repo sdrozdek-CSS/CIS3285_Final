@@ -13,7 +13,7 @@ An ASP.NET Core Razor Pages web application for browsing and purchasing retro vi
 - **Inheritance:** `RetroGame` base class extended by `CartridgeGame` and `DiscGame` for format specific attributes.
 - **Decorator Pattern:** Stackable `IOrderItem` decorators (`SaleDiscountDecorator`, `NewSaveBatteryDecorator`, `ProtectiveCaseDecorator`) dynamically modify item pricing and descriptions.
 - **Dependency Injection & Interfaces:** Services and repositories (`IGameRepository`, `IOrderPricingService`) are registered in `Program.cs` and passed via constructor injection.
-- **Single Responsibility Principle:** Data access, pricing logic, receipt exporting, and page handlers are separated into dedicated classes to remove bloat.
+- **Single Responsibility Principle:** Data access and pricing logic are separated into dedicated classes to remove bloat.
 - **Async/Await:** Asynchronous database queries and file I/O operations.
 
 ## Project Structure
