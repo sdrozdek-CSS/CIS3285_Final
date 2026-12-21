@@ -40,6 +40,13 @@ namespace RetroGameStore.Data
         public Task<RetroGame?> GetByIdAsync(int id) =>
             Task.FromResult(_games.FirstOrDefault(g => g.Id == id));
 
+        public Task<List<string>> GetPlatformsAsync() =>
+            Task.FromResult(_games
+                .Select(g => g.Platform)
+                .Distinct(StringComparer.OrdinalIgnoreCase)
+                .OrderBy(platform => platform)
+                .ToList());
+
         public Task<List<RetroGame>> GetByPlatformAsync(string platform) =>
             Task.FromResult(_games.Where(g =>
                 g.Platform.Equals(platform, StringComparison.OrdinalIgnoreCase)).ToList());

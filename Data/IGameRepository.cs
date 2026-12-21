@@ -6,6 +6,7 @@ namespace RetroGameStore.Data
     {
         Task<List<RetroGame>> GetAllAsync();
         Task<RetroGame?> GetByIdAsync(int id);
+        Task<List<string>> GetPlatformsAsync();
         Task<List<RetroGame>> GetByPlatformAsync(string platform);
         Task<List<RetroGame>> GetPopularAsync();
         Task<List<RetroGame>> GetOnSaleAsync();

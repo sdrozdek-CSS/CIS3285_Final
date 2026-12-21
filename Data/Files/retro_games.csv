@@ -1,0 +1,26 @@
+Discriminator,Title,Platform,Description,ReleaseYear,Price,ImageUrl,IsPopular,IsOnSale,Condition,HasSaveBattery,DiskCount
+CartridgeGame,The Legend of Zelda,NES,"An adventure game with a save battery.",1987,34.99,,1,0,Used,Yes,
+DiskGame,Chrono Cross,PS1,"A role-playing game spanning parallel worlds.",1999,44.99,,0,1,Used,,2
+CartridgeGame,Pokemon Yellow,Game Boy,"A role-playing game where you catch them all.",1997,24.99,,1,0,Used,Yes,
+DiskGame,Metal Gear Solid,PS1,"A stealth action game set in a top secret facility.",1999,19.99,,0,1,Used,,2
+CartridgeGame,Sonic the Hedgehog,Genesis,A high-speed platform game.,1991,19.99,,1,0,Used,No,
+CartridgeGame,Super Metroid,SNES,A bounty hunter explores an alien planet.,1994,44.99,,1,0,Used,Yes,
+CartridgeGame,Donkey Kong Country,SNES,A platform game starring Donkey Kong and Diddy Kong.,1994,29.99,,0,1,Used,Yes,
+CartridgeGame,Mega Man 2,NES,A robot master action platformer.,1988,24.99,,1,0,Used,No,
+CartridgeGame,Kirbys Dream Land,Game Boy,A handheld platform adventure.,1992,14.99,,0,1,Used,No,
+CartridgeGame,Pokemon Red,Game Boy,A role-playing game about collecting creatures.,1998,39.99,,1,0,Used,Yes,
+CartridgeGame,The Legend of Zelda Links Awakening,Game Boy,An island adventure with puzzle dungeons.,1993,34.99,,0,0,Used,Yes,
+CartridgeGame,EarthBound,SNES,A quirky role-playing adventure in a modern setting.,1995,79.99,,1,0,Used,Yes,
+CartridgeGame,Tetris,Game Boy,A classic falling-block puzzle game.,1989,14.99,,0,0,Used,No,
+CartridgeGame,Castlevania III Draculas Curse,NES,A gothic action adventure with branching routes.,1990,29.99,,0,1,Used,No,
+CartridgeGame,Super Mario 64,N64,A 3D platform adventure in Peachs Castle.,1996,34.99,,1,0,Used,No,
+DiskGame,Final Fantasy VII,PS1,A role-playing adventure against the Shinra corporation.,1997,39.99,,1,0,Used,,3
+DiskGame,Resident Evil 2,PS1,A survival horror game set in Raccoon City.,1998,29.99,,1,0,Used,,2
+DiskGame,Crash Bandicoot,PS1,A platform game starring a bandicoot.,1996,19.99,,0,1,Used,,1
+DiskGame,Tekken 3,PS1,A one-on-one fighting game.,1998,24.99,,0,0,Used,,1
+DiskGame,Silent Hill,PS1,A survival horror game in a fog-covered town.,1999,44.99,,1,0,Used,,1
+DiskGame,Sonic Adventure,Dreamcast,A 3D platform adventure featuring Sonic and friends.,1998,29.99,,0,1,Used,,1
+DiskGame,Shenmue,Dreamcast,An open-world adventure set in Japan.,1999,49.99,,0,0,Used,,3
+DiskGame,The Legend of Zelda The Wind Waker,GameCube,A sailing adventure across a great sea.,2002,49.99,,1,0,Used,,1
+DiskGame,Metroid Prime,GameCube,A first-person exploration adventure on an alien world.,2002,34.99,,1,0,Used,,1
+DiskGame,Kingdom Hearts,PS2,An action role-playing adventure with Disney characters.,2002,24.99,,0,1,Used,,1

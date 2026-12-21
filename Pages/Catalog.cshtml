@@ -3,10 +3,26 @@
 
 @{
     ViewData["Title"] = "Catalog";
-    var games = await GameRepository.GetAllAsync();
+    var selectedSystem = Request.Query["system"].ToString();
+    var systems = await GameRepository.GetPlatformsAsync();
+    var games = string.IsNullOrWhiteSpace(selectedSystem)
+        ? await GameRepository.GetAllAsync()
+        : await GameRepository.GetByPlatformAsync(selectedSystem);
 }
 
 <h1>Game catalog</h1>
+<form method="get">
+    <label for="system">Browse by system</label>
+    <select id="system" name="system">
+        <option value="">All systems</option>
+        @foreach (var system in systems)
+        {
+            <option value="@system" selected="@(string.Equals(selectedSystem, system, StringComparison.OrdinalIgnoreCase))">@system</option>
+        }
+    </select>
+    <button type="submit">Filter</button>
+</form>
+
 <div class="game-grid">
 @foreach (var game in games)
 {
@@ -22,5 +38,9 @@
         }
         <a asp-page="/Details" asp-route-id="@game.Id">View details</a>
     </article>
+}
+@if (games.Count == 0)
+{
+    <p>No games found for this system.</p>
 }
 </div>
