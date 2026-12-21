@@ -4,7 +4,7 @@ An ASP.NET Core Razor Pages web application for browsing and purchasing retro vi
 
 ## Features
 
-- **Home Page:** Displays popular titles and currently discounted games, along with links for various platforms.
+- **Home Page:** Displays popular titles and currently discounted games, along with links for the catalog and cart.
 - **Format Filtering:** Browse and search inventory by console format.
 - **Item Customization:** Add optional services to orders, like a fresh battery for cartridge games, with dynamic price calculation.
 
