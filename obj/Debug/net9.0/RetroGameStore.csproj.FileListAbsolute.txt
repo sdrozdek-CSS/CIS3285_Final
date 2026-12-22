@@ -17,7 +17,6 @@ C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\ne
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\scopedcss\bundle\RetroGameStore.styles.css
-C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\cvtsbr4njb-{0}-vp7a9dejxh-vp7a9dejxh.gz
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\staticwebassets.build.json.cache
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\staticwebassets.development.json
@@ -175,3 +174,4 @@ C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\ne
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\net9.0\runtimes\iossimulator-x64\native\e_sqlite3.a
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\net9.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\net9.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\cvtsbr4njb-{0}-ghxxih2xhf-ghxxih2xhf.gz

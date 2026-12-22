@@ -27,6 +27,10 @@
 @foreach (var game in games)
 {
     <article class="game-card">
+        @if (!string.IsNullOrWhiteSpace(game.ImageUrl))
+        {
+            <img class="game-card-image" src="@game.ImageUrl" alt="@game.Title" />
+        }
         <div class="platform">@game.Platform</div>
         <h2>@game.Title</h2>
         <p>Released @game.ReleaseYear</p>

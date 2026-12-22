@@ -1,3 +1,4 @@
+// Used to initially populate the game repository with hardcoded data for testing and development purposes.
 using RetroGameStore.Models;
 
 namespace RetroGameStore.Data
