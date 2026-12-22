@@ -1,7 +1,39 @@
 @page
+@inject RetroGameStore.Data.IGameRepository GameRepository
+@inject RetroGameStore.Services.ICartService CartService
+
 @{
     ViewData["Title"] = "Cart";
+    var cartItems = new List<(RetroGame Game, int Quantity)>();
+    foreach (var line in CartService.GetLines())
+    {
+        var game = await GameRepository.GetByIdAsync(line.GameId);
+        if (game is null)
+        {
+            throw new InvalidOperationException($"Cart contains unknown game ID {line.GameId}.");
+        }
+
+        cartItems.Add((game, line.Quantity));
+    }
+    var total = cartItems.Sum(item => item.Game.Price * item.Quantity);
 }
 
 <h1>Your cart</h1>
-<p>Your cart is currently empty.</p>
+@if (cartItems.Count == 0)
+{
+    <p>Your cart is currently empty.</p>
+}
+else
+{
+    <ul>
+    @foreach (var item in cartItems)
+    {
+        <li>
+            @item.Game.Title (@item.Game.Platform) —
+            @item.Quantity × @item.Game.Price.ToString("C")
+            = @((item.Game.Price * item.Quantity).ToString("C"))
+        </li>
+    }
+    </ul>
+    <p><strong>Total: @total.ToString("C")</strong></p>
+}

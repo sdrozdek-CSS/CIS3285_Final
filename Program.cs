@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using RetroGameStore.Data;
+using RetroGameStore.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +11,10 @@ builder.Services.AddDbContext<RetroStoreContext>(options =>
 builder.Services.AddRazorPages();
 builder.Services.AddScoped<IGameRepository, EfGameRepository>();
 builder.Services.AddControllersWithViews();
+builder.Services.AddDistributedMemoryCache();
+builder.Services.AddSession();
+builder.Services.AddHttpContextAccessor();
+builder.Services.AddScoped<ICartService, SessionCartService>();
 
 var app = builder.Build();
 
@@ -28,6 +33,7 @@ if (!app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseRouting();
+app.UseSession();
 app.UseAuthorization();
 
 app.MapRazorPages();

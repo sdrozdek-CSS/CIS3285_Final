@@ -6,6 +6,7 @@ An ASP.NET Core Razor Pages web application for browsing and purchasing retro vi
 
 - **Home Page:** Displays popular titles and currently discounted games, along with links for the catalog and cart.
 - **Format Filtering:** Browse and search inventory by console format.
+- **Cart Service:** Add items to a cart for a future purchase.
 - **Item Customization:** Add optional services to orders, like a fresh battery for cartridge games, with dynamic price calculation.
 
 ## Architecture & Design Patterns
@@ -15,6 +16,10 @@ An ASP.NET Core Razor Pages web application for browsing and purchasing retro vi
 - **Dependency Injection & Interfaces:** Services and repositories (`IGameRepository`, `IOrderPricingService`) are registered in `Program.cs` and passed via constructor injection.
 - **Single Responsibility Principle:** Data access and pricing logic are separated into dedicated classes to remove bloat.
 - **Async/Await:** Asynchronous database queries and file I/O operations.
+
+## Image Assets
+
+- Images for game covers were downloaded from two websites: 'https://www.thecoverproject.net/' and 'https://archives.bulbagarden.net/wiki/Main_Page'
 
 ## Project Structure
 

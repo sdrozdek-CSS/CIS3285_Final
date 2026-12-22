@@ -1,4 +1,5 @@
 @page "{id:int}"
+@model RetroGameStore.Pages.DetailsModel
 @inject RetroGameStore.Data.IGameRepository GameRepository
 
 @{
@@ -26,6 +27,9 @@ else
             <dt>Condition</dt><dd>@game.Condition</dd>
             <dt>Price</dt><dd>@game.Price.ToString("C")</dd>
         </dl>
+        <form method="post" asp-page-handler="AddToCart" asp-route-id="@game.Id">
+            <button class="button" type="submit">Add to cart</button>
+        </form>
         <a class="button" asp-page="/Catalog">Back to catalog</a>
     </article>
 }
