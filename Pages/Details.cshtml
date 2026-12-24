@@ -19,17 +19,23 @@
 else
 {
     <article class="details">
-        <div class="platform">@game.Platform</div>
-        <h1>@game.Title</h1>
-        <p>@game.Description</p>
-        <dl>
-            <dt>Release year</dt><dd>@game.ReleaseYear</dd>
-            <dt>Condition</dt><dd>@game.Condition</dd>
-            <dt>Price</dt><dd>@game.Price.ToString("C")</dd>
-        </dl>
-        <form method="post" asp-page-handler="AddToCart" asp-route-id="@game.Id">
-            <button class="button" type="submit">Add to cart</button>
-        </form>
-        <a class="button" asp-page="/Catalog">Back to catalog</a>
+        <div class="details-content">
+            <div class="platform">@game.Platform</div>
+            <h1>@game.Title</h1>
+            <p>@game.Description</p>
+            <dl>
+                <dt>Release year</dt><dd>@game.ReleaseYear</dd>
+                <dt>Condition</dt><dd>@game.Condition</dd>
+                <dt>Price</dt><dd>@game.Price.ToString("C")</dd>
+            </dl>
+            <form method="post" asp-page-handler="AddToCart" asp-route-id="@game.Id">
+                <button class="button" type="submit">Add to cart</button>
+            </form>
+            <a class="button" asp-page="/Catalog">Back to catalog</a>
+        </div>
+        @if (!string.IsNullOrWhiteSpace(game.ImageUrl))
+        {
+            <img class="game-card-image game-image-details" src="@game.ImageUrl" alt="@game.Title" />
+        }
     </article>
 }
