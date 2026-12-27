@@ -18,4 +18,14 @@ public class CartModel : PageModel
         _cartService.Remove(id);
         return RedirectToPage("/Cart");
     }
+
+    public async Task<IActionResult> OnPostReplaceSaveBatteryAsync(int id, bool replaceSaveBattery)
+    {
+        if (!await _cartService.SetBatteryReplacementAsync(id, replaceSaveBattery))
+        {
+            return NotFound();
+        }
+
+        return RedirectToPage("/Cart");
+    }
 }

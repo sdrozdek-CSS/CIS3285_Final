@@ -5,7 +5,7 @@
 
 @{
     ViewData["Title"] = "Cart";
-    var cartItems = new List<(RetroGame Game, int Quantity)>();
+    var cartItems = new List<(RetroGame Game, int Quantity, bool ReplaceSaveBattery)>();
     foreach (var line in CartService.GetLines())
     {
         var game = await GameRepository.GetByIdAsync(line.GameId);
@@ -14,9 +14,10 @@
             throw new InvalidOperationException($"Cart contains unknown game ID {line.GameId}.");
         }
 
-        cartItems.Add((game, line.Quantity));
+        cartItems.Add((game, line.Quantity, line.ReplaceSaveBattery));
     }
-    var total = cartItems.Sum(item => item.Game.Price * item.Quantity);
+    var total = cartItems.Sum(item =>
+        (item.Game.Price + (item.ReplaceSaveBattery ? 5m : 0m)) * item.Quantity);
 }
 
 <h1>Your cart</h1>
@@ -27,12 +28,27 @@
 else
 {
     <ul>
-    @foreach (var item in cartItems)
+    @foreach ((RetroGame Game, int Quantity, bool ReplaceSaveBattery) item in cartItems)
     {
         <li>
             @item.Game.Title (@item.Game.Platform) —
-            @item.Quantity × @item.Game.Price.ToString("C")
-            = @((item.Game.Price * item.Quantity).ToString("C"))
+            @item.Quantity × @((item.Game.Price + (item.ReplaceSaveBattery ? 5m : 0m)).ToString("C"))
+            = @(((item.Game.Price + (item.ReplaceSaveBattery ? 5m : 0m)) * item.Quantity).ToString("C"))
+
+            @if (item.Game is CartridgeGame cartridge && cartridge.HasSaveBattery == "Yes")
+            {
+                <form method="post" asp-page-handler="ReplaceSaveBattery" asp-route-id="@item.Game.Id">
+                <label>
+                    <input type="checkbox"
+                           name="replaceSaveBattery"
+                           value="true"
+                           checked="@item.ReplaceSaveBattery"
+                           onchange="this.form.requestSubmit()" />
+                    Replace save battery for $5
+                </label>
+                </form>
+            }
+
             <form method="post" asp-page-handler="Remove" asp-route-id="@item.Game.Id">
                 <button type="submit">Remove</button>
             </form>

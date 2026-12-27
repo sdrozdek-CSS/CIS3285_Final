@@ -7,11 +7,19 @@
     <link rel="stylesheet" href="~/css/site.css" />
 </head>
 <body>
+@inject RetroGameStore.Services.ICartService CartService
+@{
+    var cartItemCount = CartService.GetLines().Sum(line => line.Quantity);
+}
     <header>
         <nav>
-            <a class="brand" asp-page="/Index">Retro Game Store</a>
-            <a asp-page="/Catalog">Catalog</a>
-            <a asp-page="/Cart">Cart</a>
+            <a class="brand" asp-page="/Index"><img src="~/images/logo.png" alt="Retro Game Store"></a>
+            <a asp-page="/Catalog"><img src="~/images/catalog.png" alt="Catalog"></a>
+            <a asp-page="/Cart"><img src="~/images/cart.png" alt="Cart"></a>
+            @if (cartItemCount > 0)
+            {
+                <span class="cart-count">@cartItemCount</span>
+            }
         </nav>
     </header>
     <main>

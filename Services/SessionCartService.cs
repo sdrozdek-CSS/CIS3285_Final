@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Microsoft.AspNetCore.Http;
 using RetroGameStore.Data;
+using RetroGameStore.Models;
 
 namespace RetroGameStore.Services;
 
@@ -58,4 +59,24 @@ public class SessionCartService : ICartService
 
     private void SaveLines(List<CartLine> cart) =>
         Session.SetString(CartSessionKey, JsonSerializer.Serialize(cart));
+
+    public async Task<bool> SetBatteryReplacementAsync(int gameId, bool replace)
+    {
+        var cart = GetLines().ToList();
+        var existingIndex = cart.FindIndex(line => line.GameId == gameId);
+
+        if (existingIndex < 0)
+            return false;
+
+        if (replace &&
+            await _gameRepository.GetByIdAsync(gameId) is not CartridgeGame { HasSaveBattery: "Yes" })
+        {
+            return false;
+        }
+
+        cart[existingIndex] = cart[existingIndex] with { ReplaceSaveBattery = replace };
+
+        SaveLines(cart);
+        return true;
+    }
 }
