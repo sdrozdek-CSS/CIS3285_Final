@@ -8,7 +8,7 @@ An ASP.NET Core Razor Pages web application for browsing and purchasing retro vi
 - **Format Filtering:** Browse and search inventory by console format.
 - **Cart Service:** Add items to a cart for a future purchase.
 - **Item Customization:** Add optional services to orders, like a fresh battery for cartridge games, with dynamic price calculation.
-- **Images:** Each game has a box art image to increase the website's aesthetic appeal.
+- **Design:** Each game has a box art image to increase the website's aesthetic appeal.
 
 ## Architecture & Design Patterns
 
