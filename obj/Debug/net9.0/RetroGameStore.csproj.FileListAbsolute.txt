@@ -36,10 +36,7 @@ C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\ne
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\RetroGameStore.sourcelink.json
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\jsmodules\jsmodules.build.manifest.json
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\scopedcss\scopedcss.cache
-C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\h9hnhm94vo-{0}-tchfgznwy8-tchfgznwy8.gz
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\whc5jh585i-{0}-jo8xkaomn5-jo8xkaomn5.gz
-C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\ldaqg6df0t-{0}-v1vy2to33n-v1vy2to33n.gz
-C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\021dhgk4b6-{0}-ysew0n4kjn-ysew0n4kjn.gz
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\RetroGam.DC88F6B6.Up2Date
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\net9.0\appsettings.json
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\RetroGameStore.csproj.AssemblyReference.cache
@@ -175,3 +172,6 @@ C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\ne
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\net9.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\bin\Debug\net9.0\runtimes\linux-riscv64\native\libe_sqlite3.so
 C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\cvtsbr4njb-{0}-f4ahiqr4qd-f4ahiqr4qd.gz
+C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\h9hnhm94vo-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\ldaqg6df0t-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\stefa\OneDrive\Documents\css\SOFTWARE DESIGN\CIS3285_Final\obj\Debug\net9.0\compressed\021dhgk4b6-{0}-s4lgjzma9z-s4lgjzma9z.gz

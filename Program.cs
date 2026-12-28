@@ -1,3 +1,5 @@
+// CIS 3285 Final Project
+// Program.cs - Entry point for the RetroGameStore application
 using Microsoft.EntityFrameworkCore;
 using RetroGameStore.Data;
 using RetroGameStore.Services;
